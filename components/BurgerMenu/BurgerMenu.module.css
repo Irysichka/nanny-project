@@ -1,0 +1,76 @@
+.burgerMenu {
+    background-color: #103931;
+    position: fixed;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transform: translateY(-12px);
+    transition: opacity 400ms ease, transform 300ms ease;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 9999999;
+}
+.active {
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
+    pointer-events: all;
+}
+
+.list{
+padding-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-direction: column;
+    gap: 32px;
+margin-bottom: 20px;
+} 
+
+.item{
+font-weight: 400;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.01em;
+    color: #fbfbfb;
+}
+
+.logIn{
+border: 1px solid rgba(251, 251, 251, 0.4);
+    border-radius: 30px;
+    text-align: center;
+padding: 12px 37px;
+    width: 124px;
+    height: 48px;
+    color: #fbfbfb;
+}
+
+.register{
+border: 1px solid rgba(251, 251, 251, 0.4);
+    border-radius: 30px;
+    text-align: center;
+    display: flex;
+        justify-content: center;
+        align-items: center;
+    width: 144px;
+    height: 48px;
+    color: #fbfbfb;
+}
+
+.svg{
+    fill: #fbfbfb;
+}
+
+.svgCont{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+@media screen and (min-width: 768px) {
+    .burgerMenu {
+        display: none;
+    }
+}

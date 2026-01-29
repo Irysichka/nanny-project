@@ -1,0 +1,53 @@
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body{
+color: #fbfbfb;
+font-family: var(--font-family), "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+    border: none;
+}
+
+li {
+  list-style: none;
+}
+
+.container {
+  min-width: 320px;
+  max-width: 375px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 768px;
+    padding: 0 32px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .container {
+    max-width: 1440px;
+    padding: 0 128px;
+  }
+}
